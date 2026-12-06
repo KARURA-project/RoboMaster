@@ -1,0 +1,40 @@
+{
+  "$schema": "https://raw.githubusercontent.com/platformio/platformio-core/develop/platformio/assets/schema/library.json",
+  "name": "RoboMaster",
+  "version": "0.2.0",
+  "description": "Safe, portable control for DJI RoboMaster motors and controllers.",
+  "keywords": [
+    "robomaster",
+    "can",
+    "motor",
+    "pid"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/KARURA-project/RoboMaster.git"
+  },
+  "authors": [
+    {
+      "name": "Kio (Kanata Hagiwara)",
+      "email": "domka.mechanic@gmail.com",
+      "maintainer": true
+    }
+  ],
+  "license": "MIT",
+  "frameworks": "*",
+  "platforms": "*",
+  "headers": "RoboMasterCore.h",
+  "dependencies": {
+    "CANBridge": "https://github.com/KARURA-project/CANBridge.git"
+  },
+  "export": {
+    "exclude": [
+      ".git",
+      ".github",
+      "test",
+      ".DS_Store",
+      "**/.DS_Store",
+      "examples/platformio/*/.pio"
+    ]
+  }
+}
